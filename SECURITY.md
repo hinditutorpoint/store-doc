@@ -12,8 +12,8 @@
 
 If you discover a security vulnerability in `store-doc/laravel-storage-driver` (such as credential leakage, HMAC bypass, TLS/redirect issues, or path traversal), please report it privately via:
 
-- GitHub Security Advisories: https://github.com/storedoc/s3-store-doc/security/advisories/new
-- Email: support@store-doc.com
+- GitHub Security Advisories: https://github.com/hinditutorpoint/store-doc/security/advisories/new
+- Email: hinditutorpoint@gmail.com
 
 Please include:
 1. A description of the vulnerability and its potential impact.
